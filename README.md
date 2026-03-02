@@ -2,7 +2,7 @@ vibrato analysis
 
 
 
-1. Objective
+1. Purpose
 
 : To compare eGeMAPS features between non-vibrato and vibrato vocal recordings, and analyze the impact of vibrato on vocal characteristics.
 
@@ -26,7 +26,7 @@ vibrato analysis
 
 \- Feature differences are largest in the order
 
-: F0\_range > loudness\_mean > spectral\_flux  
+ (F0\_range > loudness\_mean > spectral\_flux)
 
 \- `features/feature\_diff\_summary.csv`: CSV of comparison results  
 
@@ -36,23 +36,21 @@ vibrato analysis
 
 4\. Experimental Insights
 
-\- Vibrato strongly increases pitch range (F0\_range), indicating wider frequency modulation  
+\- Vibrato mainly increases pitch range (F0_range), indicating wider frequency modulation
 
-\- Loudness\_mean and spectral\_flux also increase, suggesting more dynamic and textured sound  
+\- Loudness_mean and spectral_flux also rise, suggesting more dynamic and textured sound 
 
-\- Other features show smaller differences, implying vibrato mostly affects pitch and energy distribution
+\- Other features show smaller differences, implying vibrato primarily affects pitch and energy distribution
 
 
 
 5\. Limitations
 
-\- Analysis is based on a small dataset (pilot study)  
+\- This pilot study is based on a small dataset, and only a subset of eGeMAPS features was considered
 
-\- Only a subset of eGeMAPS features was considered  
+\- Temporal dynamics and perceptual evaluations were not incorporated  
 
-\- Temporal dynamics and perceptual evaluations were not incorporated
-
-\- During recording, pitch tended to be slightly higher in vibrato segments, and small variations in note length and dynamics across phrases were observed, suggesting that recording conditions and individual vocal performance affected the data; these factors could be better controlled in future recordings.
+\- During recording, pitch tended to be slightly higher in vibrato segments, and small variations in note length and dynamics across phrases were observed. Future recordings should better control these factors to reduce variability.
 
 
 
